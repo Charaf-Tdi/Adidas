@@ -1,0 +1,110 @@
+*
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+a{
+    color: white;
+    
+}
+body
+{
+    background: linear-gradient(#111,#222);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body::after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    position: absolute;
+    z-index: -1;
+    clip-path: circle(40% at right 70%);
+}
+.continer
+{
+    width: 80%;
+    height: 80%;
+    background-color: blue;
+    background-color: rgba(255,255, 255, 0.1);
+    border-radius: 20px;
+   
+    
+}
+nav
+{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    width: 80%;
+    margin: auto;
+}
+ul
+{
+   
+    width: 60%;
+display: flex;
+justify-content: space-evenly;
+}
+ul a 
+{
+   text-decoration: none;
+   list-style: none;
+}
+nav a{
+    text-decoration: none;
+    letter-spacing: 3px;
+    
+}
+nav .log
+{
+    font-size: x-large;
+    color: chartreuse;
+}
+nav a:hover
+{
+    font-weight: 700;
+}
+.content p,h2
+{
+  color: yellow;
+     margin: 10px 0;
+     width: 40%;
+    
+     
+}
+.content p
+{
+    width: 50%;
+    color: white;
+    letter-spacing: 2px;
+}
+.content
+{    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    width: 80%;
+    margin: auto;
+     overflow: hidden;
+    
+}
+img
+{
+   
+    width: 400px;
+    
+}
+@media (min-width :100px) and (max-width:1050px)
+{
+    body{
+        background-color: blue;
+    }
+}
